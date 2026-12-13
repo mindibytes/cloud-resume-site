@@ -1,0 +1,113 @@
+@import url('https://googleapis.com');
+
+body {
+    background-color: hsl(40, 45%, 94%);
+    margin: 0px;
+    padding: 0px;
+    display: block;
+    width: 100%;
+    height: auto;
+    border: none;
+    color: hsl(36, 10%, 10%);
+    font-family: 'Source Serif 4', serif;
+    font-weight: 400;
+    font-size: 1.125rem;
+}
+
+.container {
+    max-width: 960px;
+    padding: 0px 24px;
+    margin: 0px auto;
+}
+
+header {
+    padding: 20px 0px;
+    border-bottom: 1.5px;
+    color: hsl(36, 10%, 10%);
+}
+
+.header-row {
+    display: flex;
+    align-items: baseline;
+    padding: 0px;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+    margin-left: auto;
+}
+
+.name-link {
+    display: inline-block;
+    color: hsl(40, 45%, 94%);
+}
+
+.nav-link, .footer-links {
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 400;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    line-height: 2;
+    color: hsl(163, 33%, 27%);
+    text-decoration: underline;
+    text-decoration-color: hsl(163, 33%, 27%);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+    transition: text-underline-offset 0.25s ease, text-decoration-color 0.25s ease;
+}
+
+.nav-link {
+    letter-spacing: 0.12em;
+    line-height: 2;
+}
+
+.footer-links {
+    letter-spacing: 0em;
+}
+
+.nav-link:hover, .footer-links:hover {
+    color: hsl(164, 40%, 20%);
+    text-underline-offset: 8px;
+    text-decoration-color: hsl(164, 40%, 20%);
+}
+
+#heavy {
+    border: none;
+    height: 1.5px;
+    background-color: hsl(36, 10%, 10%);
+}
+
+.hairline {
+    border: none;
+    height: 1px;
+    background-color: hsl(36, 15%, 68%);
+}
+
+footer {
+    padding: 24px 0px 48px;
+    border-top: 1px;
+    color: hsl(36, 15%, 68%);
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.footer-link-box {
+    display: flex;
+    width: auto;
+    gap: 24px;
+}
+
+.counter {
+    display: block;
+    text-align: right;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    color: hsl(36, 10%, 10%); /* Your #B9AFA0 muted tone */
+    margin: 0;
+}
