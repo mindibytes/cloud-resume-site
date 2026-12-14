@@ -23,16 +23,3 @@ jobs:
       - name: List resources in the resource group
         run: az resource list --resource-group cloud-resume-challenge -o table
 
-      - name: Create a test storage account
-        run: |
-          az storage account create \
-            --name crctest$RANDOM$RANDOM \
-            --resource-group cloud-resume-challenge \
-            --location eastus \
-            --sku Standard_LRS
-
-      - name: Delete the test storage account
-        run: |
-          for name in $(az storage account list --resource-group cloud-resume-challenge --query "[?starts_with(name, 'crctest')].name" -o tsv); do
-            az storage account delete --name $name --resource-group cloud-resume-challenge --yes
-          done
