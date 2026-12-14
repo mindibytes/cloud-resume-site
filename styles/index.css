@@ -43,7 +43,7 @@ nav {
     color: hsl(40, 45%, 94%);
 }
 
-.nav-link, .footer-links {
+.nav-link, .footer-links, .hero-links {
     display: inline-block;
     font-family: 'IBM Plex Mono', monospace;
     font-weight: 400;
@@ -67,7 +67,7 @@ nav {
     letter-spacing: 0em;
 }
 
-.nav-link:hover, .footer-links:hover {
+.nav-link:hover, .footer-links:hover, .hero-links:hover {
     color: hsl(164, 40%, 20%);
     text-underline-offset: 8px;
     text-decoration-color: hsl(164, 40%, 20%);
@@ -110,4 +110,136 @@ footer {
     font-size: 0.75rem;
     color: hsl(36, 10%, 10%); /* Your #B9AFA0 muted tone */
     margin: 0;
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+main {
+    margin: 0px;
+    padding: 0px;
+    display: block;
+}
+
+.hero {
+    padding: 96px 0px 0px;
+}
+
+h1, .headline {
+    margin: 0px 0px 16px;
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 2.75rem;
+    line-height: 1.1;
+    color: hsl(36, 10%, 10%);
+    text-align: left;
+}
+
+.headline {
+    margin: 0px 0px 20px;
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+.summary {
+    max-width: 480px;
+    margin: 0px 0px 28px;
+    text-align: justify;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    font-weight: 400;
+    color: hsl(37, 11%, 32%);
+}
+
+.hero-link-box {
+    display: flex;
+    gap: 24px;
+    align-items: baseline;
+}
+
+.hero-links {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.125rem;
+    letter-spacing: 0em;
+    text-align: left;
+    line-height: 1.6;
+    display: inline;
+}
+
+.hero-links:focus-visible, .nav-link:focus-visible, .footer-links:focus-visible {
+    outline: 2px solid hsl(163, 33%, 27%);
+    outline-offset: 2px;
+}
+
+.latest-work {
+    margin: 72px 0px 0px;
+    padding: 0px;
+    display: block;
+}
+
+.label {
+    text-transform: capitalize;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: hsl(37, 11%, 32%);
+    line-height: 1.4;
+    text-align: left;
+    letter-spacing: 0.12em;
+    margin: 0px 0px 12px;
+}
+
+.row {
+    padding: 16px 0px;
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 24px;
+    align-items: baseline;
+}
+
+.date {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.81rem;
+    font-weight: 400;
+    color: hsl(37, 11%, 32%);
+    line-height: 1.5;
+    text-align: left;
+}
+
+.entry {
+    display: block;
+}
+
+.title {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.188rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: hsl(36, 10%, 10%);
+    text-align: left;
+    margin: 0px 0px 4px;
+    display: block;
+}
+
+.stack {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.81rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: hsl(37, 11%, 32%);
+    text-align: left;
+    margin: 0px;
+    display: block; 
+}
+
+.status {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.81rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: hsl(163, 33%, 27%);
+    text-align: left;
+    margin: 0px;
+    display: block;
 }
