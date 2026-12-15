@@ -1,0 +1,189 @@
+@import url('https://googleapis.com');
+
+body {
+    background-color: hsl(40, 45%, 94%);
+    margin: 0px;
+    padding: 0px;
+    display: block;
+    width: 100%;
+    height: auto;
+    border: none;
+    color: hsl(36, 10%, 10%);
+    font-family: 'Source Serif 4', serif;
+    font-weight: 400;
+    font-size: 1.125rem;
+}
+
+.container {
+    max-width: 960px;
+    padding: 0px 24px;
+    margin: 0px auto;
+}
+
+header {
+    padding: 20px 0px;
+    border-bottom: 1.5px;
+    color: hsl(36, 10%, 10%);
+}
+
+.header-row {
+    display: flex;
+    align-items: baseline;
+    padding: 0px;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+    margin-left: auto;
+}
+
+.nav-link, .name-link, .footer-links, .hero-links, .title-link {
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 400;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    line-height: 2;
+    color: hsl(163, 33%, 27%);
+    text-decoration: underline;
+    text-decoration-color: hsl(163, 33%, 27%);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+    transition: text-underline-offset 0.25s ease, text-decoration-color 0.25s ease;
+}
+
+.nav-link {
+    letter-spacing: 0.12em;
+    line-height: 2;
+}
+
+.footer-links {
+    letter-spacing: 0em;
+}
+
+/*.name-link {
+
+}*/
+
+.nav-link:hover, .footer-links:hover, .hero-links:hover, .name-link:hover, .title-link:hover {
+    color: hsl(164, 40%, 20%);
+    text-underline-offset: 8px;
+    text-decoration-color: hsl(164, 40%, 20%);
+}
+
+#heavy {
+    border: none;
+    height: 1.5px;
+    background-color: hsl(36, 10%, 10%);
+}
+
+.hairline {
+    border: none;
+    height: 1px;
+    background-color: hsl(36, 15%, 68%);
+}
+
+footer {
+    padding: 24px 0px 48px;
+    border-top: 1px;
+    color: hsl(36, 15%, 68%);
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.footer-link-box {
+    display: flex;
+    width: auto;
+    gap: 24px;
+}
+
+.counter {
+    display: block;
+    text-align: right;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    color: hsl(36, 10%, 10%); /* Your #B9AFA0 muted tone */
+    margin: 0;
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+main {
+    padding: 64px 0px 0px;
+    margin: 0px;
+    display: block;
+}
+
+h1 {
+    margin: 0px 0px 24px;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    text-align: left;
+}
+
+.ledger {
+    border-top: 1px;
+    border-style: solid;
+    border-color: hsl(36, 15%, 68%);
+    list-style: none;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 24px;
+    align-items: baseline;
+    padding: 16px 10px 16px 0px;
+    border-bottom: 1px;
+    border-color: hsl(36, 15%, 68%);
+}
+
+.date, .stack, .status {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 400;
+    font-size: 0.81rem;
+    line-height: 1.5;
+    color: hsl(37, 11%, 32%);
+    text-align: left;
+}
+
+.entry {
+    display: block;
+    margin: 0px;
+    padding: 0px;
+}
+
+.title-link {
+    margin: 0px 0px 4px;
+    padding: 0px;
+    display: inline-block;
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 1.19rem;
+    line-height: 1.3;
+    text-align: left;
+}
+
+.summary {
+    max-width: 480px;
+    margin: 0px 0px 4px;
+    display: block;
+    font-family: 'Source Serif 4', serif;
+    font-weight: 400;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    text-align: left;
+    color: hsl(37, 11%, 32%);
+}
+
+.status {
+    display: block;
+    text-align: right;
+    color: hsl(163, 33%, 27%);
+}
