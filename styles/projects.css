@@ -62,10 +62,6 @@ nav {
     letter-spacing: 0em;
 }
 
-/*.name-link {
-
-}*/
-
 .nav-link:hover, .footer-links:hover, .hero-links:hover, .name-link:hover, .title-link:hover {
     color: hsl(164, 40%, 20%);
     text-underline-offset: 8px;
