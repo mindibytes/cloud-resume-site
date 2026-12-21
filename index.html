@@ -1,102 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="darkreader-lock">
+<title>Mindi-Ebite Benjamin Sylva</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Shippori+Mincho:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+<script src="js/scene.js" defer></script>
+<script src="js/project.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <span class="seal" lang="ja">雲</span>
+      <a href="#projects">Projects</a>
+    </nav>
+    <div class="intro">
+      <h1>Mindi-Ebite Benjamin Sylva</h1>
+      <p class="tagline">Building cloud systems on AWS</p>
+      <p>I’m learning to design and build systems on AWS, backed by strong Python and Excel skills and a habit of working from the numbers.</p>
+      <div class="actions">
+        <a class="boxed" href="#projects">View projects</a>
+        <a class="lined" href="resume.pdf">Get resume</a>
+      </div>
+    </div>
+  </div>
+</header>
 
-    <head>
+<main class="wrap">
+  <section id="projects">
+    <h2>Projects <span lang="ja">作品</span></h2>
+    <article>
+      <span class="gold">2026</span>
+      <div class="detail">
+        <h3>Cloud resume site</h3>
+        <p>My first project: this resume, hosted and deployed on AWS. Every project I build next will be added here.</p>
+        <p class="stack">Built with S3, CloudFront, Lambda and DynamoDB</p>
+      </div>
+      <span class="gold">Live</span>
+    </article>
+  </section>
+</main>
 
-        <meta charset="utf-8">
-        <link rel="stylesheet" href="styles/index.css">
-        <title>Resume</title>
-
-    </head>
-
-    <body>
-        
-        <div class="container">
-
-            <header>
-
-                <div class="header-row">
-
-                    <a href="" class="name-link">Mindi-Ebite Benjamin Sylva</a>
-
-                    <nav>
-                        <a href="projects.html" class="nav-link">PROJECTS</a>
-                        <a href="" class="nav-link">EXPERIENCE</a>
-                        <a href="" class="nav-link">ABOUT ME</a>
-                    </nav>
-
-                </div>
-
-            </header>
-
-            <hr id="heavy">
-
-            <main>
-
-                <div class="hero">
-
-                    <h1>Mindi-Ebite Benjamin Sylva</h1>
-
-                    <p class="headline">Building cloud systems on AWS</p>
-
-                    <p class="summary">I’m learning to design and build systems on AWS, backed by strong Python and Excel skills and a habit of working from the numbers. This site is my first project: a resume hosted and deployed on AWS. Every project I build next will be added here.</p>
-
-                    <div class="hero-link-box">
-
-                        <a href="projects.html" class="hero-links">View projects</a>
-
-                        <a href="" class="hero-links">Get resume</a>
-
-                    </div>
-
-                    <section class="latest-work">
-                        <h2 class="label">latest work</h2>
-                    </section>
-
-                    <hr class="hairline">
-
-                    <div class="row">
-
-                        <p class="date">2026</p>
-
-                        <div class="entry">
-
-                            <p class="title">Cloud resume site</p>
-
-                            <p class="stack">S3, CloudFront, Lambda, DynamoDB</p>
-
-                        </div>
-
-                        <p class="status">Live</p>
-
-                    </div>
-
-                </div>
-
-            </main>
-
-            <hr class="hairline">
-
-            <footer>
-
-                <div class="footer-row">
-
-                    <div class="footer-link-box">
-                        <a href="" class="footer-links">Email</a>
-                        <a href="" class="footer-links">GitHub</a>
-                        <a href="" class="footer-links">LinkedIn</a>
-                    </div>
-
-                    <p class="counter">
-                        Visitors: <span id="visit-count">0</span>
-                    </p>
-
-                </div>
-
-            </footer>
-
-        </div>
-
-    </body>
-
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="mailto:YOUR_EMAIL">Email</a>
+      <a href="https://github.com/YOUR_USERNAME">GitHub</a>
+      <a href="https://www.linkedin.com/in/YOUR_USERNAME">LinkedIn</a>
+    </div>
+    <span>Visitors: <span id="count">…</span></span>
+  </div>
+</footer>
+</body>
 </html>
